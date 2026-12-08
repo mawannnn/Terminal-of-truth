@@ -1,5 +1,5 @@
 /*
- * THE VERDICT - Case 001: Jumat Sore di Lab 3
+ * TERMINAL OF TRUTH - Case 001: Jumat Sore di Lab 3
  *
  * Game detektif berbasis terminal. Pemain memeriksa bukti, menginterogasi,
  * lalu menuduh satu orang. Setelah itu program MENGHITUNG pembuktiannya
@@ -8,8 +8,8 @@
  *   - pernyataan eksistensial (ada kejadian ...)  -> cari contoh
  *   - pembuktian dengan kasus (uji tiap tersangka)
  *
- * Compile : gcc the_verdict.c -o the_verdict
- * Jalankan: ./the_verdict   (Windows: .\the_verdict.exe)
+ * Compile : gcc main.c -o terminal-of-truth
+ * Jalankan: ./terminal-of-truth   (Windows: .\terminal-of-truth.exe)
  */
 #include <stdio.h>
 #include <string.h>
@@ -291,7 +291,7 @@ int keluar_tak_tercatat(int siapa) {
 
 void tampil_prolog(void) {
     printf("=========================================\n");
-    printf("   THE VERDICT\n");
+    printf("   TERMINAL OF TRUTH\n");
     printf("   Case 001: Jumat Sore di Lab 3\n");
     printf("=========================================\n\n");
 
