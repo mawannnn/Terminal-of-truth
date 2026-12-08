@@ -14,6 +14,7 @@ and the case is settled by proof by cases.
 Any C compiler with a C99 standard library (gcc shown).
 
 ```
+git clone https://github.com/mawannnn/Terminal-of-truth.git
 gcc main.c -o terminal-of-truth
 ./terminal-of-truth
 ```
